@@ -2,6 +2,11 @@
 __pycache__/
 .pytest_cache/
 .DS_Store
+.env
+.env.*
+!.env.example
+.scrape/
+/visitingjogja_jogjaprov_go_id/items.jl
 /diy-schools.jsonl
 
 /demo/event_recording.json

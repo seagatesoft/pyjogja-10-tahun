@@ -1,0 +1,44 @@
+{
+  "_encoding": null,
+  "headers": [
+    [
+      "Content-Length",
+      "38589"
+    ],
+    [
+      "Date",
+      "Sun, 29 Nov 2026 15:54:58 GMT"
+    ],
+    [
+      "Server",
+      "nginx/1.31.8"
+    ],
+    [
+      "Content-Type",
+      "text/html; charset=UTF-8"
+    ],
+    [
+      "X-Powered-By",
+      "PHP/7.4.33"
+    ],
+    [
+      "Link",
+      "<https://visitingjogja.jogjaprov.go.id/wp-json/wp/v2/categories/4>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\""
+    ],
+    [
+      "Vary",
+      "Accept-Encoding"
+    ],
+    [
+      "Set-Cookie",
+      "cookiesession1=678B289597FC17715F48B42F77C26F58;Expires=Mon, 29 Nov 2027 15:54:36 GMT;Path=/;HttpOnly"
+    ],
+    [
+      "Content-Security-Policy",
+      "frame-ancestors 'self' https://*.jogjaprov.go.id"
+    ]
+  ],
+  "status": 200,
+  "type": "HttpResponse",
+  "url": "https://visitingjogja.jogjaprov.go.id/event-agenda-pariwisata-jogja/page/209/"
+}

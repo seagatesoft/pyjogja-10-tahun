@@ -5,6 +5,9 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+    "dotenv>=0.9.9",
+    "html-text>=0.7.1",
+    "instructor>=1.17.0",
     "ipython>=9.18.1",
     "pydantic>=2.14.3",
     "scrapy>=2.20.0",
