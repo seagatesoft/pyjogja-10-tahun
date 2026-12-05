@@ -67,6 +67,4 @@ Extracting structured data from free-form text is no longer a difficult task.
 
 ### 3.b. Websites to Scrape
 
-* [Data Referensi Pendidikan Kemendikdasmen](https://referensi.data.kemendikdasmen.go.id/)
 * [Events in Yogyakarta](https://visitingjogja.jogjaprov.go.id/event-agenda-pariwisata-jogja/) for structured data extraction from free-form text.
-

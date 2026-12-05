@@ -1,0 +1,48 @@
+{
+  "_encoding": null,
+  "headers": [
+    [
+      "Content-Length",
+      "47644"
+    ],
+    [
+      "Date",
+      "Sun, 29 Nov 2026 15:55:50 GMT"
+    ],
+    [
+      "Server",
+      "nginx/1.31.8"
+    ],
+    [
+      "Content-Type",
+      "text/html; charset=UTF-8"
+    ],
+    [
+      "X-Powered-By",
+      "PHP/7.4.33"
+    ],
+    [
+      "X-Pingback",
+      "https://visitingjogja.jogjaprov.go.id/xmlrpc.php"
+    ],
+    [
+      "Link",
+      "<https://visitingjogja.jogjaprov.go.id/?p=9341>; rel=shortlink"
+    ],
+    [
+      "Vary",
+      "Accept-Encoding"
+    ],
+    [
+      "Set-Cookie",
+      "cookiesession1=678B2895085DE13DC8F241037ABCCEE8;Expires=Mon, 29 Nov 2027 15:55:27 GMT;Path=/;HttpOnly"
+    ],
+    [
+      "Content-Security-Policy",
+      "frame-ancestors 'self' https://*.jogjaprov.go.id"
+    ]
+  ],
+  "status": 200,
+  "type": "HttpResponse",
+  "url": "https://visitingjogja.jogjaprov.go.id/9341/jadwal-event-di-bulan-ramadhan-1438h/"
+}
